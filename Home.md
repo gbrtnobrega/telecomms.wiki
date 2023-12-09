@@ -2,6 +2,8 @@
 
 Projeto proposto para a disciplina de telecomunicações no período letivo 2023.2 como principal nota e requisito de conclusão.
 
+Use a barra lateral para navegação entre os tópicos.
+
 ***
 
 ### Integrantes
