@@ -1,10 +1,10 @@
-### **PROJETO DE REESTRUTURAÇÃO DA INFRAESTRUTURA DE REDE DE INTERNET DO IFMA CAMPUS IMPERATRIZ**
+**PROJETO DE REESTRUTURAÇÃO DA INFRAESTRUTURA DE REDE DE INTERNET DO IFMA CAMPUS IMPERATRIZ**
 
 Projeto proposto para a disciplina de telecomunicações no período letivo 2023.2 como principal nota e requisito de conclusão.
 
 ***
 
-### Integrantes:
+### Integrantes
 
 * Gabriel Brito Nóbrega
 * Gustavo dos Reis Costa Melo
@@ -13,5 +13,5 @@ Projeto proposto para a disciplina de telecomunicações no período letivo 2023
 * Rodrigo Bezerra Castro Araújo
 * Sérgio Manoel Claudino Leite
 
-### Professor Orientador:
+### Professor Orientador
 * Paulo Henrique Sousa Barbosa
